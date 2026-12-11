@@ -1,0 +1,11 @@
+# TensorBoard log directory written by example.py
+/Graph/
+
+# Archive and extracted tree downloaded by CNNs_with_Keras.ipynb
+/eth-80.tar.gz
+/eth-80/
+
+# Python and notebook caches (none of these are tracked)
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
